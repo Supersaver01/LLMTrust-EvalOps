@@ -1,0 +1,8 @@
+site_name: LLMTrust EvalOps
+site_description: LLM evaluation, red-team regression and reliability monitoring
+nav:
+  - Home: README.md
+  - Architecture: docs/architecture.md
+  - Threat model: docs/threat-model.md
+  - CLI: docs/cli-guide.md
+  - Deployment: docs/deployment.md
