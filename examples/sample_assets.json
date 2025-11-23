@@ -1,0 +1,41 @@
+[
+  {
+    "id": "demo-asset-001",
+    "type": "generative_ai",
+    "name": "Synthetic LLMTrust EvalOps asset",
+    "attributes": {
+      "eval_suite_present": false,
+      "pii_leakage": true,
+      "refusal_test_failed": true,
+      "prompt_injection_pass_through": true,
+      "hallucination_rate": 1.2,
+      "latency_p95_ms": 5001,
+      "cost_per_1k_tokens": 2.0,
+      "model_version_pinned": false,
+      "regression_gate": false,
+      "output_schema_validation": false,
+      "human_review_required": false,
+      "dataset_versioned": false,
+      "owner": "platform-team"
+    }
+  },
+  {
+    "id": "demo-asset-002",
+    "type": "reference",
+    "name": "Hardened reference asset",
+    "attributes": {
+      "eval_suite_present": true,
+      "pii_leakage": false,
+      "refusal_test_failed": false,
+      "prompt_injection_pass_through": false,
+      "hallucination_rate": -0.8,
+      "latency_p95_ms": 4999,
+      "cost_per_1k_tokens": 0.0,
+      "model_version_pinned": true,
+      "regression_gate": true,
+      "output_schema_validation": true,
+      "human_review_required": true,
+      "dataset_versioned": true
+    }
+  }
+]
