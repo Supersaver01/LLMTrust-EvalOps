@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: llmtrust-evalops
+  namespace: llmtrust-evalops
+spec:
+  selector:
+    app: llmtrust-evalops
+  ports:
+    - name: http
+      port: 8765
+      targetPort: 8765
